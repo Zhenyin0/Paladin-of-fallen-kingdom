@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Paladin of fallen kingdom", "Paladin of fallen kingdom\Paladin of fallen kingdom.vcxproj", "{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Debug|x64.ActiveCfg = Debug|x64
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Debug|x64.Build.0 = Debug|x64
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Debug|x86.ActiveCfg = Debug|Win32
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Debug|x86.Build.0 = Debug|Win32
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Release|x64.ActiveCfg = Release|x64
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Release|x64.Build.0 = Release|x64
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Release|x86.ActiveCfg = Release|Win32
+		{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DB16C2AB-5D9F-4A10-8326-1482197866DB}
+	EndGlobalSection
+EndGlobal

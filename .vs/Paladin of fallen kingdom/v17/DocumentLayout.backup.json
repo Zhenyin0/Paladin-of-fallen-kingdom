@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u5C0F\u6E38\u620F\u5F00\u53D1\\Paladin of fallen kingdom studio\\main\\Paladin of fallen kingdom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}|Paladin of fallen kingdom\\Paladin of fallen kingdom.vcxproj|D:\\\u5C0F\u6E38\u620F\u5F00\u53D1\\Paladin of fallen kingdom studio\\main\\Paladin of fallen kingdom\\Paladin of fallen kingdom\\entrance.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6BAF1C1B-2256-4BC3-A370-BAEE690AA813}|Paladin of fallen kingdom\\Paladin of fallen kingdom.vcxproj|solutionrelative:Paladin of fallen kingdom\\entrance.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "entrance.cpp",
+              "DocumentMoniker": "D:\\\u5C0F\u6E38\u620F\u5F00\u53D1\\Paladin of fallen kingdom studio\\main\\Paladin of fallen kingdom\\Paladin of fallen kingdom\\entrance.cpp",
+              "RelativeDocumentMoniker": "Paladin of fallen kingdom\\entrance.cpp",
+              "ToolTip": "D:\\\u5C0F\u6E38\u620F\u5F00\u53D1\\Paladin of fallen kingdom studio\\main\\Paladin of fallen kingdom\\Paladin of fallen kingdom\\entrance.cpp",
+              "RelativeToolTip": "Paladin of fallen kingdom\\entrance.cpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-19T06:17:32.118Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
